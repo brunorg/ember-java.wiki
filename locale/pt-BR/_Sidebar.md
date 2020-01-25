@@ -1,4 +1,4 @@
-| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/brunorg/ember-java/wiki/Home) | [![de-DE](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/pt.png)](https://github.com/brunorg/ember-java/wiki/Home-pt-BR) |
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/brunorg/ember-java/wiki/Home) | [![pt-BR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/br.png)](https://github.com/brunorg/ember-java/wiki/Home-pt-BR) |
 | --- | --- |
 
 ***
