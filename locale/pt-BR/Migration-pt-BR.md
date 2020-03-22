@@ -99,7 +99,7 @@ Contém apenas 4 ícones que indicam os estado de: error, worn, info, ok
 
 ## 2. Modelo de Dados
 
-![Modelo do Ember Java](https://github.com/brunorg/ember-java/wiki/ember-java.png)
+![Modelo do Ember Java](https://github.com/brunorg/ember-java/wiki/ember-java-model.png)
 
 O modelo está representado na forma de entidade relacionamento mas como será migrado para o MongoDB a representação abaixo em JSON é melhor já que o pedido pode ser uma coleção que contém um array com vários itens de produtos.
 
